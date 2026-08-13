@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Report</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .report {
+            width: 600px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        #title {
+            text-align: center;
+            color: darkblue;
+            font-size: 30px;
+        }
+
+        .student {
+            font-size: 18px;
+            padding: 8px;
+            margin: 5px;
+            background-color: #eeeeee;
+            border-radius: 5px;
+        }
+
+        .marks {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e6f7ff;
+            border-radius: 5px;
+        }
+
+        #marks {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        #result {
+            text-align: center;
+            color: green;
+            font-size: 24px;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="report">
+
+    <h1 id="title">STUDENT REPORT</h1>
+
+    <h2>Student Details</h2>
+
+    <p class="student">Name: Rohith Kalavalapudi</p>
+    <p class="student">Roll No: 23CSE101</p>
+    <p class="student">Course: B.Tech CSE</p>
+    <p class="student">Year: 3rd Year</p>
+    <p class="student">College: NBKR Institute of Science and Technology</p>
+
+    <div class="marks">
+        <h2>Academic Details</h2>
+
+        <p>Programming in Java: 85</p>
+        <p>Data Structures: 82</p>
+        <p>Database Management Systems: 88</p>
+        <p>Operating Systems: 80</p>
+        <p>Computer Networks: 84</p>
+
+        <p id="marks">Total Marks: 419 / 500</p>
+    </div>
+
+    <h2 id="result">Result: PASS</h2>
+
+</div>
+
+<script>
+
+let title = document.querySelector("#title");
+let student = document.querySelector(".student");
+let marks = document.querySelector("#marks");
+
+title.style.color = "blue";
+student.style.color = "green";
+marks.style.fontSize = "22px";
+
+</script>
+
+</body>
+</html>
